@@ -24,13 +24,13 @@
     "7557704101128310023"
   ],
   "contentBootstrapped": true,
-  "currentLiveId": null,
-  "lastLiveStatus": false,
-  "liveStartedAt": null,
-  "liveMessageId": null,
-  "lastLiveUpdateAt": null,
-  "lastViewerCount": null,
-  "lastTotalViewers": null,
+  "currentLiveId": "7714678918981159732",
+  "lastLiveStatus": true,
+  "liveStartedAt": "2026-12-02T12:14:34.000Z",
+  "liveMessageId": "1577659487945498725",
+  "lastLiveUpdateAt": "2026-12-02T12:15:34.971Z",
+  "lastViewerCount": 2,
+  "lastTotalViewers": 2,
   "knownMemberIds": [
     "408785106942164992",
     "411916947773587456",
@@ -68,5 +68,5 @@
     "867738927796322344"
   ],
   "memberBootstrapped": true,
-  "lastCheckedAt": "2026-12-02T12:14:19.442Z"
+  "lastCheckedAt": "2026-12-02T12:15:34.972Z"
 }
