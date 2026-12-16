@@ -28,9 +28,9 @@
   "lastLiveStatus": true,
   "liveStartedAt": "2026-12-16T02:33:29.000Z",
   "liveMessageId": "1582586621302280193",
-  "lastLiveUpdateAt": "2026-12-16T03:34:15.616Z",
-  "lastViewerCount": 56,
-  "lastTotalViewers": 698,
+  "lastLiveUpdateAt": "2026-12-16T03:39:16.907Z",
+  "lastViewerCount": 16,
+  "lastTotalViewers": 800,
   "knownMemberIds": [
     "408785106942164992",
     "411916947773587456",
@@ -68,5 +68,5 @@
     "867738927796322344"
   ],
   "memberBootstrapped": true,
-  "lastCheckedAt": "2026-12-16T03:38:18.320Z"
+  "lastCheckedAt": "2026-12-16T03:39:18.360Z"
 }
